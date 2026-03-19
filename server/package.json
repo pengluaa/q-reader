@@ -1,0 +1,30 @@
+{
+	"name": "reader",
+	"version": "0.0.1",
+	"author": "WQS",
+	"main": "app",
+	"description": "reader",
+	"keywords": [
+		"node.js",
+		"javascript"
+	],
+	"repository": {},
+	"license": "MIT",
+	"engines": {
+		"node": ">=7.8.0"
+	},
+	"scripts": {
+		"dev": "set NODE_ENV=development& nodemon app.js",
+		"prod": "set NODE_ENV=production& node app.js"
+	},
+	"dependencies": {
+		"koa": "^2.11.0",
+		"iconv-lite": "^0.4.24",
+		"koa-router": "^7.4.0",
+		"moment": "^2.22.2",
+		"mysql": "^2.16.0",
+		"temme": "^0.7.0"
+	},
+	"devDependencies": {
+	}
+}

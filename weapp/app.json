@@ -1,0 +1,44 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/tab/tab",
+    "pages/search/search",
+    "pages/bookDetail/bookDetail",
+    "pages/chapterDetails/chapterDetails",
+    "pages/reader/reader",
+    "pages/authorBook/authorBook",
+    "pages/mine/mine",
+    "pages/otherPage/otherPage"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "WeChat",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "/assets/bookShelf.png",
+        "selectedIconPath": "/assets/bookShelf_h.png",
+        "text": "书架"
+      },
+      {
+        "pagePath": "pages/tab/tab",
+        "iconPath": "/assets/recommend.png",
+        "selectedIconPath": "/assets/recommend_h.png",
+        "text": "推荐"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "iconPath": "/assets/ico_mine.png",
+        "selectedIconPath": "/assets/ico_mine_h.png",
+        "text": "我的"
+      }
+    ],
+    "color": "#cdcdcd",
+    "selectedColor": "#1296db"
+  }
+}

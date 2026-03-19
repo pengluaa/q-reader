@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "bookList": "/component/bookList/bookList",
+    "backTop": "/component/backTop/backTop"
+  }
+}
